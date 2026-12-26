@@ -100,3 +100,14 @@ h2{font-size:21px}p{font-size:14px}
 
 [role=dialog] label.option{display:flex;align-items:center;justify-content:center;box-sizing:border-box;margin:18px 0 16px;border-radius:10px;cursor:pointer;line-height:1.4;white-space:normal}
 [role=dialog] label.option:hover{background:#eef1ff;color:#424ce2}
+
+.manage{width:min(330px,75vw);margin:auto;text-align:left}
+.manage h2,.manage h3{text-align:left;margin:4px 0 10px}
+.manage p{font-size:14px;line-height:1.45;margin:13px 0}
+.manage input{display:block;margin:6px 0 0;width:100%;border:1px solid #cad4e9;border-radius:10px;padding:10px}
+.manage h3{font-size:15px;margin-top:22px}
+.manage button:disabled{opacity:.48}
+.deviceRow{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e4eafa;padding:10px 0;overflow-wrap:anywhere}
+.deviceRow button{color:#ae2949}.deviceRow small{margin:5px 0}
+.device span{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:760px){.device span{display:none}.device{gap:1px}}
