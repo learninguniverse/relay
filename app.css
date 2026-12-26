@@ -97,3 +97,6 @@ h2{font-size:21px}p{font-size:14px}
 .setup{width:min(92%,460px);padding:26px;overflow:auto;display:block;flex:none;max-height:90dvh;margin:auto}
 .setup h2{margin-top:14px}.setup label{display:block;font-size:13px;font-weight:bold;margin:13px 0}
 .setup input{display:block;width:100%;margin:5px 0;border:1px solid #ccd2eb;border-radius:9px;padding:9px}.setup small{line-height:1.5}
+
+[role=dialog] label.option{display:flex;align-items:center;justify-content:center;box-sizing:border-box;margin:18px 0 16px;border-radius:10px;cursor:pointer;line-height:1.4;white-space:normal}
+[role=dialog] label.option:hover{background:#eef1ff;color:#424ce2}
