@@ -1,0 +1,99 @@
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(125deg,#f2f5ff,#f6f8ff 50%,#f1f3ff);color:#17213c;font:15px Arial,sans-serif;height:100dvh;display:flex;flex-direction:column}
+header{background:white;border-bottom:1px solid #e6e9f3}
+nav,strong,button,section,.composer,.status,.hint,small,a,aside,.files{display:flex;align-items:center;gap:9px}
+nav{max-width:1160px;margin:auto;height:76px;padding:0 36px}
+strong{font-size:26px;letter-spacing:-1.2px;margin-right:auto;gap:11px}
+button,a{font:inherit;color:#586681;background:transparent;cursor:pointer;border:0;border-radius:10px;justify-content:center;padding:9px;text-decoration:none}
+button:hover,a:hover{background:#eef1ff;color:#424ce2}
+button:disabled{cursor:default}
+svg{flex:none;width:21px;height:21px;stroke-width:1.9}
+.status{color:#52607a;font-size:14px;margin-right:14px}
+i{width:8px;height:8px;border-radius:100%;background:#e4a442;box-shadow:0 0 0 4px #fff5de}
+.Synced i{background:#19b77e;box-shadow:0 0 0 4px #e2faf1}
+.device,.connect,.option{font-weight:600;font-size:14px;border:1px solid #dfe4ef;color:#2e3953;padding:10px 14px}
+.device svg:last-child{width:15px}
+main{position:relative;background:white;min-height:0;flex:1;width:min(940px,93%);margin:clamp(20px,4.5vh,58px) auto;border-radius:24px;border:1px solid #e1e6f5;box-shadow:0 10px 40px #273a8d09,0 2px 6px #273a8d04;display:flex;flex-direction:column;overflow:hidden}
+section{padding:19px 26px;border-bottom:1px solid #edf0f7;gap:12px}
+section>svg{width:25px;height:25px}
+h1{font-size:19px;letter-spacing:-.5px;margin:0 auto 0 0}
+.connect,.files button{background:#eff1ff;color:#4753e4;border:0}
+.connect:hover{background:#e2e6ff}
+.connect svg{width:18px;height:18px}
+.list{overflow:auto;flex:1;padding:10px 28px}
+.empty{height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+.empty img{width:min(316px,85%);max-height:48%;margin-bottom:14px}
+h2{font-size:24px;letter-spacing:-.8px;margin:0}
+p{color:#697590;line-height:1.6;margin:10px 0}
+footer{padding:14px 26px 18px}
+.composer{padding:10px 12px;gap:1px;border:1px solid #dce1ef;border-radius:19px;box-shadow:0 3px 12px #1b307109}
+.composer:focus-within{border-color:#8b98ff}
+textarea,input{border:none;outline:none;font:16px/24px Arial;color:inherit;flex:1;min-width:0;resize:none;max-height:110px;padding:0 14px;margin-left:9px;border-left:1px solid #e3e6ef}
+textarea::placeholder{color:#909ab1}
+.send,.primary{background:#5060f7;color:white;border-radius:14px;width:44px;height:44px}
+.send:hover,.primary:hover{background:#394ae5;color:white}
+.send svg{width:25px;height:25px;stroke-width:2.4}
+.hint{font-size:12px;color:#78839b;justify-content:center;margin-top:14px;gap:6px;overflow:hidden;white-space:nowrap}
+.hint svg{width:13px;height:14px}
+.files{overflow:auto;padding-bottom:10px}
+.files button{white-space:nowrap;font-size:13px}
+.shade,.drop{position:fixed;inset:0;background:#15205450;display:grid;place-items:center;z-index:3}
+.drop{pointer-events:none;background:#eef0ffef;position:absolute;color:#4c55d9;font-size:22px}
+[role=dialog]{position:relative;background:white;width:fit-content;max-width:94%;padding:44px 28px 26px;border-radius:21px;text-align:center}
+[role=dialog] p{max-width:310px}
+.big{max-height:76dvh;max-width:100%}
+.close{position:absolute;right:6px;top:5px}
+.primary,.option{width:100%;margin-top:12px}
+.red{background:#c32b49}
+output{position:fixed;bottom:14%;left:50%;transform:translateX(-50%);background:#17213c;color:white;padding:12px 18px;border-radius:12px;z-index:5}
+article{display:flex;align-items:flex-start;flex-direction:column;margin:18px 0}
+.mine{align-items:flex-end}
+small{font-size:12px;color:#657490;gap:6px;margin-bottom:6px}
+small svg,aside svg{height:16px;width:16px}
+time{color:#818da3}
+.bubble{max-width:85%;border-radius:5px 16px 16px;background:#f3f5fa;padding:7px;overflow-wrap:anywhere}
+.mine .bubble{background:#e9edff;border-radius:16px 5px 16px 16px}
+.msg{padding:6px 10px;white-space:pre-wrap;line-height:1.45;user-select:text}
+aside{justify-content:flex-end;gap:2px}
+aside button{padding:5px}
+.preview{padding:0;display:block}
+.preview img{width:310px;max-width:100%;max-height:290px;object-fit:contain;border-radius:11px}
+a{justify-content:flex-start;color:#263459}
+a span{margin-right:auto}
+a small{margin:3px 0 0}
+.search{padding:6px 12px}
+@media(max-width:660px){
+nav{height:60px;padding:0 15px}
+strong{font-size:22px;gap:7px}strong img{width:32px}
+.device,.connect{padding:8px;gap:6px;font-size:12px}
+.device svg{width:17px;height:17px}
+.status{font-size:12px;margin-right:6px}
+main{margin:0;width:100%;border:0;border-radius:0}
+section{padding:13px 14px;gap:6px}
+h1{font-size:17px}
+section>svg{width:21px}
+.list{padding:8px 14px}
+footer{padding:8px 11px max(12px,env(safe-area-inset-bottom))}
+.composer{padding:7px}
+.composer button{padding:7px}
+textarea{margin-left:4px;padding:0 8px}
+.send{width:39px;height:39px}
+h2{font-size:21px}p{font-size:14px}
+.empty img{width:260px}
+.hint{margin-top:10px}
+}
+@media(max-height:510px){.empty img,.empty p,.hint{display:none}nav{height:52px}section,footer{padding:6px 12px}main{margin:0 auto}}
+.switch{display:flex;padding:4px;border-radius:13px;background:#eef1fa;margin-right:22px}
+.switch button{font-size:14px;padding:8px 17px;font-weight:600}
+.switch [aria-pressed=true]{background:white;color:#4753e4;box-shadow:0 1px 5px #23335e1a}
+.Connected i{background:#19b77e;box-shadow:0 0 0 4px #e2faf1}
+[role=dialog]{max-height:95dvh;overflow:auto}
+.pair{width:min(340px,76vw)}
+.pair video,.pair img{width:100%;max-height:44dvh;object-fit:contain}
+.pair details{margin-top:15px;cursor:pointer;font-size:14px;color:#536289}
+.pair textarea{width:100%;margin:10px 0 0;border:1px solid #dce1ef}
+.pair [role=alert]{color:#aa3344}
+@media(max-width:760px){nav{padding:0 10px;gap:6px}.switch{margin:0}.switch button{font-size:12px;padding:7px 9px}.status{display:none}.device{font-size:0;gap:3px}.device svg{width:18px}.hint{font-size:11px}}
+.setup{width:min(92%,460px);padding:26px;overflow:auto;display:block;flex:none;max-height:90dvh;margin:auto}
+.setup h2{margin-top:14px}.setup label{display:block;font-size:13px;font-weight:bold;margin:13px 0}
+.setup input{display:block;width:100%;margin:5px 0;border:1px solid #ccd2eb;border-radius:9px;padding:9px}.setup small{line-height:1.5}
